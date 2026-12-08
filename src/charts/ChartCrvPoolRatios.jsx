@@ -105,7 +105,7 @@ export default class ChartCrvPoolRatios extends React.Component {
               maintainAspectRatio: false,
               
               scales: {
-                xAxes: {
+                x: {
                     grid: {
                       color: 'rgba(0, 0, 0, 0.0)',
                       tickMarkLength: 10,
@@ -115,7 +115,7 @@ export default class ChartCrvPoolRatios extends React.Component {
                     },
                     stacked: true
                   },
-                yAxes: {
+                y: {
                     grid: {
                       color: 'rgba(0, 0, 0, 0.0)',
                       tickMarkLength: 10,

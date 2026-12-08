@@ -88,7 +88,7 @@ export default class ChartAlEthConvexRates extends React.Component {
               maintainAspectRatio: false,
               
               scales: {
-                xAxes: {
+                x: {
                     grid: {
                       color: 'rgba(0, 0, 0, 0.0)',
                       tickMarkLength: 10,
@@ -97,7 +97,7 @@ export default class ChartAlEthConvexRates extends React.Component {
                       maxTicksLimit: 10,
                     },
                   },
-                yAxes: {
+                y: {
                     grid: {
                       color: 'rgba(0, 0, 0, 0.0)',
                       tickMarkLength: 10,

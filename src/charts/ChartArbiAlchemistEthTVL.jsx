@@ -74,16 +74,18 @@ saveCanvas() {
               maintainAspectRatio: false,
               
               scales: {
-                xAxes: {
+                x: {
                     grid: {
                       color: 'rgba(0, 0, 0, 0.0)',
                       tickMarkLength: 10,
                     },
                     ticks: {
                       maxTicksLimit: 10,
+                      // Chart.js 4 would lay these dates almost flat; keep the angle they had.
+                      minRotation: 50,
                     },
                   },
-                yAxes: {
+                y: {
                     grid: {
                       color: 'rgba(0, 0, 0, 0.0)',
                       tickMarkLength: 10,

@@ -84,7 +84,7 @@ export default class ChartAlusdPrice extends React.Component {
             maintainAspectRatio: false,
             
             scales: {
-              xAxes: {
+              x: {
                   type: 'time',
                   time: {
                     tooltipFormat: "yyyy-MM-dd",
@@ -97,7 +97,7 @@ export default class ChartAlusdPrice extends React.Component {
                     maxTicksLimit: 10,
                   },
               },
-              yAxes: {
+              y: {
                   grid: {
                     color: 'rgba(0, 0, 0, 0.0)',
                     tickMarkLength: 10,
