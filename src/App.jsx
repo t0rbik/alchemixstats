@@ -13,7 +13,7 @@ import Transmuters from './Transmuters';
 import { Link } from "react-router-dom";
 //import { formatDate, datesEqual, wait } from './Functions';
 import { addresses, abis } from './Constants';
-import { MaskIcon, ThemeToggle } from './Icons';
+import { AlchemixLogo, MaskIcon, ThemeToggle } from './Icons';
 import { applyChartTheme } from './charts/chartTheme';
 import {
   Chart as ChartJS,
@@ -37,8 +37,6 @@ import imgAlcxLogoOnlySvg from './logos/alcx_logo_only.svg';
 import imgVaultsSvg from './logos/vaults.svg';
 import imgDebtThinSvg from './logos/debt_thin.svg';
 import imgAlusdSvg from './logos/alusd.svg';
-import imgAlchemixStatsLogoSvg from './logos/alchemix-stats-logo.svg';
-import imgAlchemixStatsLogoLightSvg from './logos/alchemix-stats-logo-light.svg';
 
 //const web3 = new Web3('https://eth-mainnet.gateway.pokt.network/v1/5f3453978e354ab992c4da79');
 //FOR TESTING - const web3 = new Web3('https://eth-mainnet.g.alchemy.com/v2/m4nhopYhysiwNnoLZ7vnyxxwjHHtYcKP');
@@ -948,7 +946,7 @@ export default class App extends React.Component {
     <div className={`${this.state.isDarkMode ? 'App-dark-mode' : 'App'}`}>
       <div className="header-container">
         <div className="header-style">
-          <img className="alchemix-logo" src={ this.state.isDarkMode ? imgAlchemixStatsLogoSvg : imgAlchemixStatsLogoLightSvg } alt="Alchemix Stats" />
+          <AlchemixLogo suffix="STATS" />
         </div>
         <ThemeToggle isDarkMode={this.state.isDarkMode} onClick={() => this.toggleLightMode()} />
       </div>

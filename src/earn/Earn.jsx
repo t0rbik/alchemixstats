@@ -5,7 +5,7 @@ import '../App.css';
 import ConvexDescription from './description/ConvexDescription';
 import VelodromeDescription from './description/VelodromeDescription';
 import { Link } from 'react-router-dom';
-import imgAlchemixEarnLogoSvg from '../logos/alchemix-earn-logo.svg';
+import { AlchemixLogo } from '../Icons';
 import imgStatsInactiveSvg from '../logos/stats_inactive.svg';
 import imgEarnActiveSvg from '../logos/earn_active.svg';
 import imgAlusdSvg from '../logos/alusd.svg';
@@ -19,7 +19,7 @@ export default class Earn extends Component {
     return <div className="App-dark-mode">
       <div className="header-container">
         <div className="header-style">
-          <img className="alchemix-logo" src={ imgAlchemixEarnLogoSvg } alt="ALCX earn logo" />
+          <AlchemixLogo suffix="EARN" />
         </div>
         <div className="header-switcher">
           <Link to="/" style={{ textDecoration: 'none' }}>
